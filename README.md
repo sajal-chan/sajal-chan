@@ -1,4 +1,4 @@
-## Hi there 👋
+https://tenor.com/view/coding-vs-code-code-programming-funny-gif-12006599336304631475
 
 <!--
 **sajal-chan/sajal-chan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

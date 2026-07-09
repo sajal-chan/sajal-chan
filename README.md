@@ -1,11 +1,11 @@
-            _       _____________________________________________________________________________________ 
+```
+ _____________________________________________________________________________________ 
  ___  __ _ (_) __ _| |                         Technology: TSC + JS + PostgreSQL + React + React Native
 / __|/ _` || |/ _` | |                         Hobbies: Consuming stories + Music + Hanging out
 \__ \ (_| || | (_| | |                         Age: 22
-|___/\__,_|/ |\__,_|_|                         Lets Collaborate on something cool !!
+|___/\__,_|/ |\__,_|_|                         Let's Collaborate on something cool !!
          |__/____________________________________________________________________________________________         
-
-
+```
 <!--
 **sajal-chan/sajal-chan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

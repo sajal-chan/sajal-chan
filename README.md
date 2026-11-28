@@ -1,6 +1,6 @@
 ```
             ______________________________________________________________________________________________ 
- ___  __ _ (_) __ _| |                         Technology: TSC + JS + PostgreSQL + React + React Native
+ ___  __ _ (_) __ _| |                         Technology: Python + TSC + PostgreSQL + React
 / __|/ _` || |/ _` | |                         Hobbies: Consuming stories + Music + Hanging out
 \__ \ (_| || | (_| | |                         Age: 23
 |___/\__,_|/ |\__,_|_|                         Let's Collaborate on something cool !!
